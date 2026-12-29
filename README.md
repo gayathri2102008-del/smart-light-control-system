@@ -31,7 +31,7 @@ Working Principle
 
 Code
 
-The Arduino program is available in "sketch.ino".
+The Arduino program is available in "sketch.ion".
 
 Simulation
 
